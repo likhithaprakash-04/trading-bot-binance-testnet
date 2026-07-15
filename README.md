@@ -30,11 +30,42 @@ trading_bot/
 
 ## Setup
 
-### 1. Create a Binance Futures Testnet account
-1. Go to https://testnet.binancefuture.com
-2. Log in with a GitHub account (this is how the testnet handles auth).
-3. Once logged in, go to **API Key** management on the testnet site and generate an API Key + Secret.
-   > Testnet keys are separate from real Binance account keys and only work against the testnet.
+### 1. Get Binance Futures Demo Trading API keys
+Binance has been migrating its old standalone testnet web UI
+(`testnet.binancefuture.com`) into an integrated **Demo Trading**
+feature on the main site. As of this writing, the flow is:
+
+1. Log in to https://www.binance.com with your regular Binance account
+   (or create one — no KYC is required just to use Demo Trading).
+2. Navigate to **Futures → Demo Trading** (or visit
+   https://testnet.binancefuture.com, which may redirect you into the
+   Demo Trading flow) and click **Start demo trading**.
+3. From within Demo Trading, open the **API Key Management** page
+   (linked from your profile menu or the Demo Trading section itself)
+   and generate a **Demo Trading API key**.
+4. Copy the API Key and Secret Key immediately — the secret is only
+   shown once.
+
+> Demo Trading keys are separate from your real account's API keys and
+> only work against the demo/testnet REST endpoint
+> (`https://demo-fapi.binance.com`), which this app uses by default.
+> If Binance changes this URL again, override it without touching code
+> via the `BINANCE_FUTURES_BASE_URL` environment variable.
+
+> **Troubleshooting `-2015 Invalid API-key, IP, or permissions for action`:**
+> During testing, this error showed up even with a correctly-copied key.
+> The cause was an older key that didn't have the right settings. On the
+> API Key Management page, confirm the key you generate is:
+> - **Type: HMAC** (not Ed25519 or RSA — this app only supports HMAC signing)
+> - **Enable Futures** checked under API restrictions (Futures trading is
+>   not enabled by default on every key)
+> - **IP access restriction** set to Unrestricted, unless you've
+>   specifically whitelisted the IP you're running the bot from
+>
+> If you change any of these settings, generate a fresh key rather than
+> editing an existing one, and copy the new key/secret pair — an old
+> key/secret cached in your shell's environment variables will keep
+> failing even after fixing the permissions on a different key.
 
 ### 2. Install dependencies
 ```bash
