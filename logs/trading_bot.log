@@ -1,0 +1,42 @@
+2026-07-15 07:39:48 | INFO     | bot.orders | Placing MARKET BUY order for BTCUSDT (qty=0.01)
+2026-07-15 07:39:48 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-07-15 07:39:48 | INFO     | bot.client | RESPONSE | futures_create_order | response={'orderId': 3654321987, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'executedQty': '0.010', 'avgPrice': '64815.20'}
+2026-07-15 07:39:48 | INFO     | bot.orders | Placing LIMIT SELL order for BTCUSDT (qty=0.01)
+2026-07-15 07:39:48 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 65200.0, 'timeInForce': 'GTC'}
+2026-07-15 07:39:48 | INFO     | bot.client | RESPONSE | futures_create_order | response={'orderId': 3654321988, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': '0.000', 'avgPrice': '0.00000'}
+2026-07-15 07:40:15 | ERROR    | __main__ | Input validation failed: Invalid side 'WRONG'. Must be one of ['BUY', 'SELL'].
+2026-07-15 07:40:16 | ERROR    | __main__ | Input validation failed: Price is required for LIMIT and STOP_LIMIT orders.
+2026-07-15 07:40:17 | ERROR    | __main__ | Order placement failed: API key/secret not set. Export BINANCE_TESTNET_API_KEY and BINANCE_TESTNET_API_SECRET, or pass --api-key/--api-secret.
+2026-07-15 15:06:54 | INFO     | bot.client | Initialized Binance Futures Testnet client (base_url=https://testnet.binancefuture.com)
+2026-07-15 15:06:54 | INFO     | bot.orders | Placing MARKET BUY order for BTCUSDT (qty=0.01)
+2026-07-15 15:06:54 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-07-15 15:06:56 | ERROR    | bot.client | ERROR | futures_create_order | code=-2015 msg=APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 15:06:56 | ERROR    | __main__ | Order placement failed: Binance rejected the order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 19:48:29 | INFO     | bot.client | Initialized Binance Futures Testnet client (base_url=https://testnet.binancefuture.com)
+2026-07-15 19:48:29 | INFO     | bot.orders | Placing LIMIT SELL order for BTCUSDT (qty=0.01)
+2026-07-15 19:48:29 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 65000.0, 'timeInForce': 'GTC'}
+2026-07-15 19:48:31 | ERROR    | bot.client | ERROR | futures_create_order | code=-2015 msg=APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 19:48:31 | ERROR    | __main__ | Order placement failed: Binance rejected the order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 19:49:37 | INFO     | bot.client | Initialized Binance Futures Testnet client (base_url=https://testnet.binancefuture.com)
+2026-07-15 19:49:37 | INFO     | bot.orders | Placing MARKET BUY order for BTCUSDT (qty=0.01)
+2026-07-15 19:49:37 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-07-15 19:49:38 | ERROR    | bot.client | ERROR | futures_create_order | code=-2015 msg=APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 19:49:38 | ERROR    | __main__ | Order placement failed: Binance rejected the order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 19:49:47 | INFO     | bot.client | Initialized Binance Futures Testnet client (base_url=https://testnet.binancefuture.com)
+2026-07-15 19:49:47 | INFO     | bot.orders | Placing LIMIT SELL order for BTCUSDT (qty=0.01)
+2026-07-15 19:49:47 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 65000.0, 'timeInForce': 'GTC'}
+2026-07-15 19:49:48 | ERROR    | bot.client | ERROR | futures_create_order | code=-2015 msg=APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 19:49:48 | ERROR    | __main__ | Order placement failed: Binance rejected the order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 19:56:12 | INFO     | bot.client | Initialized Binance Futures Demo/Testnet client (base_url=https://demo-fapi.binance.com)
+2026-07-15 19:56:12 | INFO     | bot.orders | Placing MARKET BUY order for BTCUSDT (qty=0.01)
+2026-07-15 19:56:12 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-07-15 19:56:14 | ERROR    | bot.client | ERROR | futures_create_order | code=-2015 msg=APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 19:56:14 | ERROR    | __main__ | Order placement failed: Binance rejected the order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-15 20:04:35 | INFO     | bot.client | Initialized Binance Futures Demo/Testnet client (base_url=https://demo-fapi.binance.com)
+2026-07-15 20:04:35 | INFO     | bot.orders | Placing MARKET BUY order for BTCUSDT (qty=0.01)
+2026-07-15 20:04:35 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-07-15 20:04:36 | INFO     | bot.client | RESPONSE | futures_create_order | response={'orderId': 21913221777, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ20ec1905acdb10f7ae47d3', 'price': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1784126076327}
+2026-07-15 20:05:30 | INFO     | bot.client | Initialized Binance Futures Demo/Testnet client (base_url=https://demo-fapi.binance.com)
+2026-07-15 20:05:30 | INFO     | bot.orders | Placing LIMIT SELL order for BTCUSDT (qty=0.01)
+2026-07-15 20:05:30 | INFO     | bot.client | REQUEST | futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 65000.0, 'timeInForce': 'GTC'}
+2026-07-15 20:05:33 | INFO     | bot.client | RESPONSE | futures_create_order | response={'orderId': 21913334123, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJb3ade73e79d2880074165f', 'price': '65000.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1784126132795}
